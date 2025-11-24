@@ -2,7 +2,7 @@
 function Footer() {
     return (
         <footer className="footer">
-            <small>© 2024 Ziroll development. All rights reserved.</small>
+            <small>© 2025 SudeepSudhevan development. All rights reserved.</small>
         </footer>
     )
 }
