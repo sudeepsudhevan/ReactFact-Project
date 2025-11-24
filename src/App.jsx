@@ -1,13 +1,13 @@
 import Footer from "./components/Footer";
-import Header from "./components/Header";
-import MainContent from "./components/MainContent";
+import Navbar from "./components/Navbar";
+import Main from "./components/Main";
 
 
 function Page() {
     return (
         <>
-            <Header />
-            <MainContent />
+            <Navbar />
+            <Main />
             <Footer />
         </>
     );
