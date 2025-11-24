@@ -60,3 +60,12 @@ body {
     color: #61DAFB;
     font-size: 1.5rem;
 }
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    text-align: center;
+    background-color: black;
+    width: 100%;
+    padding: 15px;
+}
